@@ -1,0 +1,29 @@
+# Build outputs
+SmartEnvMonitor_AndroidStudio_UI_Pro/app/build/
+SmartEnvMonitor_AndroidStudio_UI_Pro/build/
+SmartEnvMonitor_AndroidStudio_UI_Pro/.gradle/
+SmartEnvMonitor_AndroidStudio_UI_Pro/local.properties
+wulianwangproject/build/
+wulianwangproject/.gradle/
+
+# APK files
+*.apk
+
+# Archives
+*.rar
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firmware bin
+*.bin
